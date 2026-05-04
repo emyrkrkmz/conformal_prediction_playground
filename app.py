@@ -27,8 +27,7 @@ MODELS = {
     "DenseNet": "densenet_tissuemnist",
     "ViT Model 2": "vit_model2_tissuemnist",
     "ViT Model 1": "vit_model1_tissuemnist",
-
-    # "AutoKeras": "autokeras_tissuemnist",
+    "AutoKeras": "autokeras_tissuemnist",
 }
 
 st.set_page_config(page_title="Conformal Prediction Playground", layout="wide")

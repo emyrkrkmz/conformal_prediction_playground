@@ -10,9 +10,9 @@ OUTPUT_DIR = "./outputs"
 MODELS = [
     ("ResNet-50 @ 28", "Sedef", "resnet50_28_tissuemnist"),
     ("ResNet-50 @ 224", "Rabia", "resnet50_224_tissuemnist"),
-    ("ViT-B/16 M2", "Zeynep", "vit_model2_tissuemnist"),
-    ("ViT-B/16 M1", "Zeynep", "vit_model1_tissuemnist"),
-    # ("AutoSklearn / AutoKeras", "Bahadır", "autokeras_tissuemnist"),
+    ("ViT-B/16 @ M2", "Zeynep", "vit_model2_tissuemnist"),
+    ("ViT-B/16 @ M1", "Zeynep", "vit_model1_tissuemnist"),
+    ("AutoKeras", "Bahadır", "autokeras_tissuemnist"),
     ("ResNet-18 @ 28", "Emir", "resnet18_28_tissuemnist_scratch"),
     ("ResNet-18 @ 224", "Emir", "resnet18_224_tissuemnist_scratch"),
     ("DenseNet", "Nusret", "densenet_tissuemnist"),
