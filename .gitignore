@@ -1,0 +1,12 @@
+@"
+models/
+cumbersome/
+
+*.pt
+*.pth
+*.keras
+*.zip
+
+__pycache__/
+.venv/
+"@ | Out-File -Encoding utf8 .gitignore
