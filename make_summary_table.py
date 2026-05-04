@@ -18,7 +18,7 @@ MODELS = [
     ("DenseNet", "Nusret", "densenet_tissuemnist"),
 ]
 
-ALPHA = 0.05  # 95% confidence
+ALPHA = 0.05
 
 rows = []
 
