@@ -26,6 +26,8 @@ MODELS = {
     "ResNet50 - 224": "resnet50_224_tissuemnist",
     "DenseNet": "densenet_tissuemnist",
     "ViT Model 2": "vit_model2_tissuemnist",
+    "ViT Model 1": "vit_model1_tissuemnist",
+
     # "AutoKeras": "autokeras_tissuemnist",
 }
 

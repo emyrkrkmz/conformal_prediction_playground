@@ -1,0 +1,8 @@
+Model,By,Accuracy,Macro AUC,Coverage,Set Size
+ResNet-50 @ 28,Sedef,68.44%,0.9332,95.16%,2.97
+ResNet-50 @ 224,Rabia,63.79%,0.9134,95.12%,3.32
+ViT-B/16 M2,Zeynep,73.70%,0.9454,95.03%,2.72
+ViT-B/16 M1,Zeynep,73.12%,0.9497,95.10%,2.58
+ResNet-18 @ 28,Emir,67.94%,0.9249,95.10%,3.20
+ResNet-18 @ 224,Emir,69.49%,0.9352,95.05%,2.92
+DenseNet,Nusret,76.15%,0.9590,91.26%,1.78

@@ -3,9 +3,9 @@ import numpy as np
 import medmnist
 from medmnist import INFO
 
-# 🔁 burayı değiştirerek model_1 / model_2 seçebilirsin
-INPUT_DIR = "./cumbersome/ViT/model_2-20260503T182250Z-3-001/model_2"
-OUTPUT_PATH = "./outputs/vit_model2_tissuemnist_outputs.npz"
+
+INPUT_DIR = "./cumbersome/ViT/model_1-20260503T182256Z-3-001/model_1"
+OUTPUT_PATH = "./outputs/vit_model1_tissuemnist_outputs.npz"
 
 # Load probs
 val_probs = np.load(os.path.join(INPUT_DIR, "val_probabilities.npy"))
